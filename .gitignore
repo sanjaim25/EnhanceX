@@ -1,0 +1,47 @@
+# Node
+node_modules/
+.next/
+.next-dev/
+out/
+build/
+dist/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+venv/
+env/
+.Python
+pip-log.txt
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Project Specific
+backend/uploads/*
+backend/outputs/*
+!backend/uploads/.gitkeep
+!backend/outputs/.gitkeep
+ai-models/
+gfpgan/weights/
+.kiro/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
